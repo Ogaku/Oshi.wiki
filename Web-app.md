@@ -11,9 +11,9 @@ Again, the site is static and everything happens on your own device, no one's go
 1. Open [the PWA page](https://Ogaku.GitHub.io/Oshi) and click 'Share'  
 2. From the share menu, select 'Add to Home Screen'  
 3. Click Add, and continue with further app setup  
-<img src="https://github.com/user-attachments/assets/98894069-f0c9-4019-aa77-5b0ec92d9e07" width="300">
-<img src="https://github.com/user-attachments/assets/953eb269-af1d-40c5-ad9e-966c5dee1127" width="300">
-<img src="https://github.com/user-attachments/assets/41e87684-2d28-4fbd-a31c-130fda660824" width="300">
+<img src="https://github.com/user-attachments/assets/98894069-f0c9-4019-aa77-5b0ec92d9e07" width="250">
+<img src="https://github.com/user-attachments/assets/953eb269-af1d-40c5-ad9e-966c5dee1127" width="250">
+<img src="https://github.com/user-attachments/assets/41e87684-2d28-4fbd-a31c-130fda660824" width="250">
 
 ## App setup
 Some sites the app's going to scape use [Lax Cookie headers](https://stackoverflow.com/a/59995877), which block us from interacting with them and their data. To overcome this, you'll need to set up a simple proxy server on [render.com](https://render.com) to bypass this restriction. The whole setup won't take you longer than 5 minutes, no credit card or coding is required.
